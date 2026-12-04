@@ -60,7 +60,7 @@ Adobe CX Enterprise Coworkerが、コマースバックエンドとしてAdobe C
 
 完全なチュートリアルを見るには、シリーズを見るか、プロセスの特定の部分について個々のビデオを再検討します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3508993?captions=jpn&learn=on)
 
 ## 関連動画
 
