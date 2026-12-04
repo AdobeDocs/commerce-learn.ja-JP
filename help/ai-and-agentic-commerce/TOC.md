@@ -2,9 +2,9 @@
 user-guide-title: AIおよびAgentic Commerceのビデオとチュートリアル
 user-guide-description: 動画とチュートリアルで、Adobe CommerceのAIとAgentic commerce機能について説明します。
 breadcrumb-title: AIとAgentic Commerce
-source-git-commit: 1e3b88ec32913a3f7c47490b0140d86eb3be4f18
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '73'
+source-wordcount: '81'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 2%
 + [セマンティック検索](./semantic-search.md)
 + エージェント型Commerce {#agentic-commerce}
   + [製品の発見](./commerce-ai-product-discovery.md)
+  + [サードパーティコマースプラットフォーム向けのAI製品の発見](./commerce-ai-product-discovery-third-party-platforms.md)
   + [エージェント型オーサリング](./agentic-authoring.md)
   + [エージェント開発](./agentic-development.md)
 
