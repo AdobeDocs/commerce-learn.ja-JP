@@ -31,5 +31,5 @@ Adobe Commerce Optimizerを使用したSalesforce Commerce Cloud用App Builder �
 * App Builder Starter Kitをクローンし、Adobe IO CLIを使用して環境ファイルを設定します。
 * アプリをデプロイし、ワークスペースでのアクションとイベントの登録が成功したことを確認します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3476070?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3476083?captions=jpn&learn=on)
 
