@@ -12,9 +12,7 @@ source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '572'
 ht-degree: 0%
-
 ---
-
 # 分割支払いPOCの構築：App BuilderとAI ツール
 
 これは、AIを活用した開発により、分割払いの概念実証の構築を支援する一連のチュートリアルの第一弾です。 Adobe App BuilderとAdobe Commerceをクラウド（PaaS）またはオンプレミスで使用する場合は、このセッションの概要から後の実践チュートリアルに移行します。 目標、高度なアーキテクチャ、シリーズの他の部分へのロードマップを期待します。

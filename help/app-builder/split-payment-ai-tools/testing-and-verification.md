@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 359
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '907'
+source-wordcount: '909'
 ht-degree: 0%
-
 ---
-
 # 分割払いPOC：テストと検証ガイド
 
 このガイドでは、すべてのコンポーネントがテストする順序で正しく動作することを確認する方法について説明します。 下部（Commerce モジュール）から始めて作業する（App Builder）。
@@ -93,7 +91,7 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 ## ステップ 6 - テスト分割支払い注文を行う
 
 1. 100 ドル未満でカートを作成（店舗のクレジットを使用して顧客にログイン）
-2. チェックアウト時に現金を選択
+2. チェックアウト時のSelectキャッシュ
 3. 注文総額より少ない金額（例：$45の注文の$10）を入力します。
 4. 店舗のクレジットメッセージが表示されることを確認します
 5. **注文を配置**&#x200B;をクリックします
@@ -101,8 +99,8 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 注文後、Commerce Adminで次の項目を確認します。
 * 注文のステータスは`pending_payment`
 * 注文には、次の2つの履歴コメントがあります。
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` （App Builder `payment-orchestrator`から）
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."` （App Builderから）
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` （App Builder `payment-orchestrator`から）
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."` （App Builderから）
 * 分割支払い金額は、注文支払いブロックに表示されます
 
 > **App Builder コメントが表示されない場合：** App Builderのアクションログを`aio app logs`で確認します。 イベントが起動しなかったか、アクションにエラーがある可能性があります。

@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 262
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 1%
-
+source-wordcount: '776'
+ht-degree: 5%
 ---
-
 # 分割払いPOC：前提条件と環境の設定
 
 ビルドプロンプトを実行する前に、このチュートリアルのすべての手順を完了してください。 1つのステップが見つからない場合は、チュートリアルの途中でフローが壊れる最も一般的な理由です。
@@ -70,12 +68,12 @@ stage:
 
 * **[!UICONTROL Name]**: `Split Payment App Builder` （または任意の名前）
 * 「**[!UICONTROL API]**」タブで、少なくとも次の権限を付与します。
-   * `Magento_Sales::actions` （`cash-received` エンドポイントに必要）
-   * `Magento_Sales::cancel` （`cash-decline` エンドポイントに必要）
-   * 見積もりまたはカートの管理（全部または関連するサブセット）
-   * **[!UICONTROL Customer balance]** （完全または関連するサブセット）
+  * `Magento_Sales::actions` （`cash-received` エンドポイントに必要）
+  * `Magento_Sales::cancel` （`cash-decline` エンドポイントに必要）
+  * 見積もりまたはカートの管理（全部または関連するサブセット）
+  * **[!UICONTROL Customer balance]** （完全または関連するサブセット）
 
-「**[!UICONTROL Save]**」、「**[!UICONTROL Activate]**」の順に選択します。
+Select **[!UICONTROL Save]**、その後&#x200B;**[!UICONTROL Activate]**。
 
 **4つの値をすべてコピーします。これらは1回のみ表示されます：**
 

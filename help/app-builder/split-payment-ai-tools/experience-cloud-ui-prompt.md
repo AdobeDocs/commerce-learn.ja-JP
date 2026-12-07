@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 192
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '496'
+source-wordcount: '497'
 ht-degree: 0%
-
 ---
-
 # 分割支払いPOC: Experience Cloud UI拡張機能AI プロンプト
 
 これは、`commerce-checkout-starter-kit`と`commerce-backend-ui-1` パターンを使用して、**[!UICONTROL Adobe Commerce]**&#x200B;管理シェル （Experience Cloud）に分割支払い注文パネルを埋め込むオプションの手順です。 App Builder orchestratorのスタンドアロン [&#x200B; デモダッシュボード &#x200B;](./orchestrator-prompt.md)は、管理者シェルの統合なしで、同じ承認と拒否のフローをカバーしています。

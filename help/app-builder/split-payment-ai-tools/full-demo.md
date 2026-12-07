@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Technical Video
 duration: 861
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '1029'
 ht-degree: 0%
-
 ---
-
 # 分割払いPOCの作成：App Builderの完全デモ
 
 これは、Adobe CommerceとAdobe App Builder上に構築された分割払い概念実証のエンドツーエンドのチュートリアルです。 このデモでは、既にAI ツールとプロンプトを使用して、処理中のCommerce拡張機能とApp Builder アプリを生成していることを前提としています。このビデオでは、そのコードが結合され、ネイティブのLuma テーマを使用してAdobe Commerce Cloud web サイトにデプロイされ、App Builder プロジェクトが公開された後に何が起こるかを示しています。

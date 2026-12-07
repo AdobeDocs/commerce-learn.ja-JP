@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 480
 jira: KT-20902
-last-substantial-update: 2026-04-30T00:00:00Z
+last-substantial-update: 2026-04-30
 source-git-commit: 27811c05f066c95a60ac309472d6488295fb2c96
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 0%
-
 ---
-
 # 分割支払いPOC ステップバイステップの実装ガイド
 
 このページは、実装のチェックリストです。 [overview](./overview.md)と[の完全なデモ &#x200B;](./full-demo.md)をすでに視聴しており、Commerce サイトとApp Builder プロジェクトの両方の準備ができていることを前提としています。 個々のチュートリアルページには、以下の各トピックの詳細が含まれています。このページを使用して、何をすべきか、どのような順序で行うべきかを確認してください。
@@ -88,7 +86,7 @@ mysql -u <user> -p <dbname> -e "DESCRIBE sales_order;" | grep split
 
 ## フェーズ 2 – 環境変数の設定
 
-**機能：** App Builder オーケストレーター、シミュレーション スクリプト、および（オプションで）Experience Cloud UI拡張機能で使用される資格情報ファイルを準備します。 Commerce統合の同じ4つのOAuth値が、すべての`.env` ファイルで使用されます。
+**機能：** App Builder オーケストレーター、シミュレーション スクリプト、および（オプションで） Experience Cloud UI拡張機能で使用される資格情報ファイルを準備します。 Commerce統合の同じ4つのOAuth値が、すべての`.env` ファイルで使用されます。
 
 コンポーネントごとの変数の完全なリストについては、[環境変数リファレンス &#x200B;](./env-reference.md)を参照してください。
 
@@ -172,8 +170,8 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/orders/1/cash-
 
 * 注文ステータスは`pending_payment`です
 * App Builderからの2つのコメントが順番に表示されます。
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
 
 App Builder コメントが表示されない場合は、続行する前に`aio app logs`でログを確認してください。
 
@@ -212,7 +210,7 @@ node commerce-backend-ui-1/scripts/simulate-split-payment.mjs decline <entity_id
 2. **Accept**&#x200B;をクリックし、Commerceの`processing`に移動する注文を確定します
 3. 新しい注文を行い、ダッシュボードに戻り、**辞退**&#x200B;をクリックして、キャンセルを確認します
 
-## フェーズ 5 （オプション） — Experience Cloud UI拡張機能を追加します
+## フェーズ 5 （オプション） — Experience Cloud UI拡張機能を追加する
 
 このフェーズでは、スタンドアロン `demo-dashboard`を使用する代わりに、Commerce管理シェルにオペレーターダッシュボードを埋め込みます。 スタンドアロンダッシュボードがニーズを満たす場合は、このフェーズをスキップしてください。
 

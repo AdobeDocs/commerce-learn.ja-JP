@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 398
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: a9472912c20d157e310abfece16519156b10945f
 workflow-type: tm+mt
 source-wordcount: '1515'
 ht-degree: 0%
-
 ---
-
 # 分割支払いPOC：チュートリアルクイックリファレンス
 
 このページでは、分割支払い概念実証チュートリアルシリーズの構成方法について説明します。 番号付きの各ソースプロンプトファイルを公開済みのExperience League ページにマッピングし、読者に対するセクションの推奨順序をリスト化し、作成者と管理者に対するメモを収集します。

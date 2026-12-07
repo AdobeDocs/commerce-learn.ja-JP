@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 293
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '863'
 ht-degree: 1%
-
 ---
-
 # 分割払いPOC：アーキテクチャとデザインの決定
 
 このページでは、分割支払い概念実証の背後にあるアーキテクチャの選択について説明します。 このシリーズでは、ビルドプロンプトを使用する前に、各コンポーネントの構造と、独自のプロジェクト内のパターンの適応方法について理解しておきましょう。
