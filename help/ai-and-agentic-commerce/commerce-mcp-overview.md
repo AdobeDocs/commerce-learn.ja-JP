@@ -1,6 +1,6 @@
 ---
-title: Commerce MCPの概要
-description: CommerceのMCPとAdobe Commerceが、AIを利用して、商品の検索からチェックアウトまで、カタログとカートの全機能を活用して、ショッピングをどのように会話に生かすのかを解説します。
+title: 買い物客MCP サーバーの概要
+description: 買い物客のMCP サーバーとAdobe Commerceが、カタログとカートへの完全なアクセスを備えたAIを活用して、商品の発見からチェックアウトまで、ショッピングを会話に変える方法をご確認ください。
 role: User
 level: Beginner
 doc-type: Value Video
@@ -16,16 +16,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: b6410d3ce45ad1c0bdb92c8b1272a281029b97fb
 workflow-type: tm+mt
-source-wordcount: '155'
+source-wordcount: '173'
 ht-degree: 0%
 ---
-# Commerce MCPの概要
+# 買い物客MCP サーバーの概要
 
-[!BADGE 近日リリース予定]{type=Informative tooltip="この機能は近日提供開始予定です。変更される可能性があります。"}
-
-CommerceのAdobe Commerce向けMCPは、開発者がリアルタイムコマースデータとツールを活用して、発見からチェックアウトまでのカスタムエージェンティック体験を構築することを支援します。 この動画では、カスタム AI アシスタントがCommerceのMCPを使用して、買い物客の意図を理解し、関連性の高い商品レコメンデーションを提供することで、会話をコンバージョンに導いています。
+Shopper MCP Server for Adobe Commerceは、開発者がリアルタイムコマースデータとツールを活用して、発見からチェックアウトまでのカスタムエージェンティック体験を構築することを支援します。 この動画では、カスタム AI アシスタントが買い物客のMCP サーバーを使用して、買い物客の意図を理解し、関連性の高い商品レコメンデーションを提供することで、会話をコンバージョンに変えています。
 
 ## この動画は誰のためのものでしょうか？
 
@@ -41,4 +39,8 @@ CommerceのAdobe Commerce向けMCPは、開発者がリアルタイムコマー�
 * 決済プロセスを円滑に進めることができます
 * 購入した製品に特化した購入後のコンテキストに関するガイダンス
 
->[!VIDEO](https://video.tv.adobe.com/v/3492315?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
+
+## 関連資料
+
+買い物客MCP サーバーについて詳しくは、[買い物客MCP サーバーガイド ](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)を参照してください。
