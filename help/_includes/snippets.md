@@ -11,13 +11,13 @@ ht-degree: 0%
 ## EEのみの機能 {#ee-feature}
 
 <table style="border:1px solid red">
-<tr><td><img alt="Adobe Commerceの機能" src="../assets/adobe-logo.svg" width="20" height="20" /> Adobe Commerceの排他的機能のみ（<a href="https://experienceleague.adobe.com/docs/commerce-admin/user-guides/home.html#product-editions">詳細情報</a>）</td></tr>
+<tr><td><img alt="Adobe Commerceの機能" src="../assets/adobe-logo.svg" width="20" height="20" /> Adobe Commerceの排他的機能のみ（<a href="https://experienceleague.adobe.com/docs/commerce-admin/user-guides/home.html?lang=ja#product-editions">詳細情報</a>）</td></tr>
 </table>
 
 ## B2Bのみの機能 {#b2b-feature}
 
 <table style="border:1px solid green">
-<tr><td><img alt="Adobe Commerceの機能" src="../assets/b2b.svg" width="20" height="20" /> Adobe Commerce</a>の<a href="https://experienceleague.adobe.com/docs/commerce-admin/b2b/guide-overview.html">B2Bでのみ使用できる排他的機能</td></tr>
+<tr><td><img alt="Adobe Commerceの機能" src="../assets/b2b.svg" width="20" height="20" /> Adobe Commerce</a>の<a href="https://experienceleague.adobe.com/docs/commerce-admin/b2b/guide-overview.html?lang=ja">B2Bでのみ使用できる排他的機能</td></tr>
 </table>
 
 ## 400問題 {#avoid-400-error}
