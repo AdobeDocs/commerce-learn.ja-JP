@@ -195,7 +195,7 @@ Adobeの現在のドキュメントでApp Builderの出力IP範囲を確認し�
 * [ ] App Builder プロジェクトには、I/O Events サービスとCommerce イベントプロバイダーが設定されています
 * [ ] `aio login`が完了し、`aio app use`で正しいワークスペースが選択されました
 * [ ] Node.js 18以降がインストールされ、`aio` CLIがインストールされています
-* [ ] `.env` ファイルは、[分割支払いPOC：環境変数リファレンス ](./env-reference.md) （およびソースパッケージを使用している場合）ごとに準備されます
+* [ ] `.env` ファイルは、[分割支払いPOC：環境変数リファレンス &#x200B;](./env-reference.md) （およびソースパッケージを使用している場合）ごとに準備されます
 
 
 {{$include /help/_includes/split-payment-ai-tools-related-links.md}}
