@@ -43,4 +43,4 @@ Shopper MCP Server for Adobe Commerceは、開発者がリアルタイムコマ�
 
 ## 関連資料
 
-買い物客MCP サーバーについて詳しくは、[買い物客MCP サーバーガイド ](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)を参照してください。
+買い物客MCP サーバーについて詳しくは、[買い物客MCP サーバーガイド &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)を参照してください。
