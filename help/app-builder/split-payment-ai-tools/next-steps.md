@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 269
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '852'
 ht-degree: 0%
-
 ---
-
 # 分割払いPOC：概念実証の次のステップ
 
 このチュートリアルで作成したデモダッシュボードとシミュレーションスクリプトは、意図的に大まかなものです。 そのパターンを証明するために存在しているのです。 概念実証から実稼動型App Builder開発までの実用的な道筋を説明します。
@@ -25,7 +23,7 @@ ht-degree: 0%
 
 `demo-dashboard` web アクションは、Node.js関数内の文字列からHTMLを提供します。 動作しますが、制作パターンではありません。
 
-適切な置き換えは、`commerce-checkout-starter-kit`の`commerce-backend-ui-1`拡張機能です。Adobe管理UI SDKを介してCommerce管理シェルに埋め込まれたReact アプリケーションです。 生成プロンプトについては、[分割支払いPOC: Experience Cloud UI拡張機能AI プロンプト &#x200B;](./experience-cloud-ui-prompt.md)を参照してください。
+適切な置き換えは、`commerce-checkout-starter-kit`の`commerce-backend-ui-1`拡張機能です。Adobe管理UI SDKを介してCommerce管理シェルに埋め込まれたReact アプリケーションです。 生成プロンプトについては、[分割支払いPOC: Experience Cloud UI拡張機能AI プロンプト ](./experience-cloud-ui-prompt.md)を参照してください。
 
 **変更内容：**
 * オペレーターは、Commerce管理シェル（共有シークレットではなくIMS認証）を介してログインします

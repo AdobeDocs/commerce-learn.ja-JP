@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 398
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: a9472912c20d157e310abfece16519156b10945f
 workflow-type: tm+mt
 source-wordcount: '1515'
 ht-degree: 0%
-
 ---
-
 # 分割支払いPOC：チュートリアルクイックリファレンス
 
 このページでは、分割支払い概念実証チュートリアルシリーズの構成方法について説明します。 番号付きの各ソースプロンプトファイルを公開済みのExperience League ページにマッピングし、読者に対するセクションの推奨順序をリスト化し、作成者と管理者に対するメモを収集します。
@@ -194,15 +192,15 @@ ht-degree: 0%
 
 | チュートリアルセクション | Experience League page |
 | --- | --- |
-| 概要と学習目標 | [分割支払いPOCの作成：App BuilderとAI ツール &#x200B;](./overview.md) |
-| エンドツーエンドのデモ（動画） | [分割支払いPOCの作成：App Builderの完全デモ &#x200B;](./full-demo.md) |
+| 概要と学習目標 | [分割支払いPOCの作成：App BuilderとAI ツール ](./overview.md) |
+| エンドツーエンドのデモ（動画） | [分割支払いPOCの作成：App Builderの完全デモ ](./full-demo.md) |
 | 建築：どこに住むか | [分割支払いPOC: アーキテクチャとデザインの決定](./architecture-and-decisions.md) |
 | 前提条件と設定 | [分割支払いPOC：前提条件と環境の設定](./prerequisites-and-setup.md) |
-| 環境変数 | [分割支払いPOC：環境変数リファレンス &#x200B;](./env-reference.md) |
-| 手順1:Commerce モジュールの構築 | [分割支払いPOC: Commerce モジュール AI プロンプト &#x200B;](./commerce-module-prompt.md) |
-| 手順2:App Builder オーケストレーターの構築 | [分割支払いPOC: App Builder Orchestrator AI プロンプト &#x200B;](./orchestrator-prompt.md) |
-| ステップ 3：エンドツーエンドのフローをテストする | [分割支払いPOC：テストと検証ガイド &#x200B;](./testing-and-verification.md) |
-| 手順4 （オプション）：管理者UI拡張機能 | [分割支払いPOC: Experience Cloud UI拡張機能AI プロンプト &#x200B;](./experience-cloud-ui-prompt.md) |
+| 環境変数 | [分割支払いPOC：環境変数リファレンス ](./env-reference.md) |
+| 手順1:Commerce モジュールの構築 | [分割支払いPOC: Commerce モジュール AI プロンプト ](./commerce-module-prompt.md) |
+| 手順2:App Builder オーケストレーターの構築 | [分割支払いPOC: App Builder Orchestrator AI プロンプト ](./orchestrator-prompt.md) |
+| ステップ 3：エンドツーエンドのフローをテストする | [分割支払いPOC：テストと検証ガイド ](./testing-and-verification.md) |
+| 手順4 （オプション）：管理者UI拡張機能 | [分割支払いPOC: Experience Cloud UI拡張機能AI プロンプト ](./experience-cloud-ui-prompt.md) |
 | 次のステップと本番パス | [分割支払POC：概念実証の次の手順](./next-steps.md) |
 
 

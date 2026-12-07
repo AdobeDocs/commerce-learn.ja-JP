@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 503
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '1207'
+source-wordcount: '1217'
 ht-degree: 1%
-
 ---
-
 # 分割支払いPOC: Commerce モジュール AI プロンプト
 
 このページを使用して、分割支払証明のコンセプト用の`Client_SplitPayment`処理中モジュール（REST、セッション処理、**[!UICONTROL Checkout]**、および&#x200B;**[!UICONTROL Admin]** ディスプレイ）を生成するプロンプト全体をコピーします。 オペレーターワークフローはApp Builderに残ります。
