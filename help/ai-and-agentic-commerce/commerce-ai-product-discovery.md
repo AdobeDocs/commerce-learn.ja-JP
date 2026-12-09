@@ -63,4 +63,4 @@ ht-degree: 0%
 
 ## 関連資料
 
-AI エージェントが買い物客の意図に商品にアクセスし、理解し、一致させる方法を改善する方法について詳しくは、[AI商品発見ガイド ](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)を参照してください。
+AI エージェントが買い物客の意図に商品にアクセスし、理解し、一致させる方法を改善する方法について詳しくは、[AI商品発見ガイド &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)を参照してください。

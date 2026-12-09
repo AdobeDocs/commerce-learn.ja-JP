@@ -60,4 +60,4 @@ Adobe Brand VisibilityとAdobe Commerce Optimizerの連携により、サード�
 
 ## 関連資料
 
-コマースカタログをAdobe Brand Visibilityに接続する方法について詳しくは、[ コマースカタログとAdobe Brand Visibilityの統合ガイド ](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)を参照してください。
+コマースカタログをAdobe Brand Visibilityに接続する方法について詳しくは、[&#x200B; コマースカタログとAdobe Brand Visibilityの統合ガイド &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)を参照してください。
