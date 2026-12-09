@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Commerce AIによる商品の発見
@@ -59,5 +59,8 @@ ht-degree: 0%
 * AIによって最適化された製品名と説明を生成するカタログの強化
 * AI Content Visibility Checkerを使用した改善の検証
 
->[!VIDEO](https://video.tv.adobe.com/v/3492324?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
+## 関連資料
+
+AI エージェントが買い物客の意図に商品にアクセスし、理解し、一致させる方法を改善する方法について詳しくは、[AI商品発見ガイド ](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)を参照してください。
