@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -56,4 +56,8 @@ Adobe Brand VisibilityとAdobe Commerce Optimizerの連携により、サード�
 * カタログ強化による、買い物客を中心とした商品名と説明の生成
 * 強化された商品コンテンツをSalesforce Commerce Cloudに同期し、更新されたストアフロント体験を表示する
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509184?captions=jpn)
+
+## 関連資料
+
+コマースカタログをAdobe Brand Visibilityに接続する方法について詳しくは、[&#x200B; コマースカタログとAdobe Brand Visibilityの統合ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/abv-integration/overview)を参照してください。

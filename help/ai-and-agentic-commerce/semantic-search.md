@@ -16,7 +16,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
 source-wordcount: '212'
 ht-degree: 0%
@@ -44,5 +44,5 @@ ht-degree: 0%
 
 ## 関連資料
 
-- Adobe Commerce on Cloud、オンプレミス、およびAdobe Commerce as a Cloud Serviceでのデプロイメントについては、_ライブ検索ガイド_&#x200B;の[[!DNL Live Search]  セマンティック検索](https://experienceleague.adobe.com/ja/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"}を参照してください。
-- Adobe Commerce Optimizerを使用したデプロイメントについては、_Commerce Optimizer ガイド_&#x200B;の[&#x200B; セマンティック検索](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/semantic-search){target="_blank"}を参照してください。
+* Adobe Commerce on Cloud、オンプレミス、およびAdobe Commerce as a Cloud Serviceでのデプロイメントについては、_ライブ検索ガイド_&#x200B;の[[!DNL Live Search]  セマンティック検索](https://experienceleague.adobe.com/ja/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"}を参照してください。
+* Adobe Commerce Optimizerを使用したデプロイメントについては、_Commerce Optimizer ガイド_&#x200B;の[&#x200B; セマンティック検索](https://experienceleague.adobe.com/ja/docs/commerce/optimizer/setup/semantic-search){target="_blank"}を参照してください。
