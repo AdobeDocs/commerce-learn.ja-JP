@@ -4,9 +4,9 @@ user-guide-description: ビデオとチュートリアルを通じて、Adobe Co
 breadcrumb-title: ビデオとチュートリアル
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
+source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1160'
 ht-degree: 2%
 ---
 
@@ -47,6 +47,7 @@ ht-degree: 2%
   + [Adobe Commerce Optimizerの最初のインスタンスを作成する](../adobe-commerce-optimizer/create-first-instance.md)
   + [Commerce PaaS バックエンドを備えたCommerce Optimizer：概要](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [PaaSを使用したCommerce Optimizer サイトの前提条件](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
+  + [Commerce OptimizerとPaaSの接続の詳細](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
   + [Adobe Commerce Optimizer インスタンスの管理](../adobe-commerce-optimizer/managing-instances.md)
   + [サンプルデータの取り込み](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [GraphQLを使用した最初のクエリ](../adobe-commerce-optimizer/first-query.md)
