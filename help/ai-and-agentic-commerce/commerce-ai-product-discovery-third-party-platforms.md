@@ -56,7 +56,7 @@ Adobe Brand VisibilityとAdobe Commerce Optimizerの連携により、サード�
 * カタログ強化による、買い物客を中心とした商品名と説明の生成
 * 強化された商品コンテンツをSalesforce Commerce Cloudに同期し、更新されたストアフロント体験を表示する
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509184?captions=jpn)
 
 ## 関連資料
 
