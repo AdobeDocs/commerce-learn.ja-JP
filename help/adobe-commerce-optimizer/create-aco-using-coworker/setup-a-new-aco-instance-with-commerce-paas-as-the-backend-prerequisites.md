@@ -36,7 +36,7 @@ Adobe CX Enterprise Coworkerを使用して、Adobe Commerce on cloud infrastruc
 
 このセッションでは、前提条件のみを確認します。 次のセッションでは、接続の詳細の収集について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509224?captions=jpn)
 
 ## 関連動画
 

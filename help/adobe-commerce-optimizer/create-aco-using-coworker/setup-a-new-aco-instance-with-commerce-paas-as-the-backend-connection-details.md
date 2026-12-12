@@ -61,7 +61,7 @@ Adobe CX Enterprise Coworkerを使用して、バックエンドとしてAdobe C
 
 このセッションでは、接続の詳細のみを収集します。 これらの値は、シリーズの後半の設定タスクで使用できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510345?captions=jpn)
 
 ## 関連動画
 

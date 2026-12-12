@@ -50,7 +50,7 @@ Adobe Commerce Cloud プロジェクトで異なる環境のIP アドレスを�
 
 * Adobe Commerce Cloudのあらゆる環境のIP アドレスを明らかにする方法をご紹介します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510217?captions=jpn&learn=on)
 
 ## IP アドレスを取得するコマンド
 
