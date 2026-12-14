@@ -4,9 +4,9 @@ user-guide-description: ビデオとチュートリアルを通じて、Adobe Co
 breadcrumb-title: ビデオとチュートリアル
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
+source-git-commit: 784cb93358e13c078cb3b29ebcf723c2cc0e10d6
 workflow-type: tm+mt
-source-wordcount: '1160'
+source-wordcount: '1168'
 ht-degree: 2%
 ---
 
@@ -48,6 +48,7 @@ ht-degree: 2%
   + [Commerce PaaS バックエンドを備えたCommerce Optimizer：概要](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [PaaSを使用したCommerce Optimizer サイトの前提条件](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
   + [Commerce OptimizerとPaaSの接続の詳細](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
+  + [Commerce Optimizer コネクタをインストールし、同期を確認する](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-commerce-connector-install-enable-integration-and-initial-sync-and-verify-the-sync.md)
   + [Adobe Commerce Optimizer インスタンスの管理](../adobe-commerce-optimizer/managing-instances.md)
   + [サンプルデータの取り込み](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [GraphQLを使用した最初のクエリ](../adobe-commerce-optimizer/first-query.md)
@@ -316,7 +317,7 @@ ht-degree: 2%
     + [PWA Docker Development](../pwa/pwa-docker-development.md)
     + [開発のためのVeniaの設定](../pwa/set-up-venia-for-dev.md)
 
-+ [AIを活用したコマース戦略](https://experienceleague.adobe.com/ja/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
++ [AIを活用したコマース戦略](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
 
 + 監視、分析、サポート {#monitoring-analytics-support}
   + 可観測性 {#observability}
