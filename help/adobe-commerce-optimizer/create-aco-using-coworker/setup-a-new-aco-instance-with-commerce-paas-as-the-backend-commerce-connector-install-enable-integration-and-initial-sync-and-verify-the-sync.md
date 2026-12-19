@@ -65,4 +65,4 @@ API資格情報、特にクライアントの秘密鍵を保持します。 こ�
 
 コネクタがインストールされ、カタログの同期が検証されたら、Coworkerに戻って実装の次の手順を行います。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510540?captions=jpn&learn=on)
