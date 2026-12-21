@@ -16,14 +16,12 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: a72c02bee5e94e7357800fe42cd86f5166a12e9b
 workflow-type: tm+mt
-source-wordcount: '171'
+source-wordcount: '159'
 ht-degree: 0%
 ---
 # エージェント型オーサリング
-
-[!BADGE 近日リリース予定]{type=Informative tooltip="この機能は近日提供開始予定です。変更される可能性があります。"}
 
 Adobe Experience Workspaceは、マーケターと開発者がファイル構造、ページコンテンツ、メタデータ、ライブプレビューなど、単一のインターフェイスからコンテンツを制作できるエージェント型のオーサリング環境です。 Ai オーサリングアシスタントはMCP上で実行されます。 製品カタログやブランドコンテンツに直接接続できるため、タブを切り替えたり、コピー&amp;ペーストしたり、チケットをファイリングしたりすることなく、構築したい製品を記述したり、実際に視聴したりすることができます。
 
@@ -41,7 +39,7 @@ Adobe Experience Workspaceは、マーケターと開発者がファイル構造
 * カタログに対してクエリを実行し、キャンペーンページ全体を生成するように求める自然言語プロンプト
 * 公開前のブロックレベル編集とライブエッジレンダリングのプレビュー
 
->[!VIDEO](https://video.tv.adobe.com/v/3492297?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/3492281)
 
 <!-- ## Additional resources -->
 
