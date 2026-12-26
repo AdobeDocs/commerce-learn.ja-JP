@@ -47,4 +47,4 @@ Adobe CX Enterprise Coworkerを利用して、Adobe Commerce on cloud infrastruc
 
 インスタンス ID、GraphQL エンドポイント、カタログビューID、ソースロケールを使用可能にしておきます。 次のセッションでは、Adobe Site Creatorを使用してEdge Delivery Services ストアフロントを作成します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510586?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510587?captions=jpn&learn=on)
